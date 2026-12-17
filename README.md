@@ -23,8 +23,6 @@ Data is derived directly from the database via an API link and via the public da
 
 Scripts in this repo use the timeseries_clinet.R file writtin and maintained by [Aquatic Informatics](https://github.com/AquaticInformatics) and can be found in their repo [here](https://github.com/AquaticInformatics/examples/blob/fa417675042ea1f1d08358f2c42244e7c4baac23/TimeSeries/PublicApis/R/timeseries_client.R). 
 
-Updated on Dec 17 2026
-
 ## Example reports
   [7-Day Weekly ASWS Report](https://bcmoe-prod.aquaticinformatics.net/Report/Show/Snow.4B18P.Weekly%20Report/)
   
